@@ -1,0 +1,5 @@
+# Optional, offline-only quantitative research environment.
+# This file does not enable broker connectivity or live order submission.
+-r backend/requirements.txt
+skfolio==1.15.1
+nautilus-trader==1.231.0

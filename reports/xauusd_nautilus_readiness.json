@@ -1,0 +1,26 @@
+{
+  "status": "BLOCKED",
+  "nautilus_version": "1.231.0",
+  "missing_quote_fields": [
+    "ask_close",
+    "ask_high",
+    "ask_low",
+    "ask_open",
+    "bid_close",
+    "bid_high",
+    "bid_low",
+    "bid_open"
+  ],
+  "missing_instrument_fields": [
+    "lot_size",
+    "price_increment",
+    "quote_currency",
+    "size_increment",
+    "symbol",
+    "trading_hours_utc"
+  ],
+  "reasons": [
+    "broker bid/ask OHLC replay data is incomplete",
+    "broker XAUUSD contract metadata is incomplete"
+  ]
+}

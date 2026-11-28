@@ -1,0 +1,324 @@
+{
+  "generated_at_utc": "2026-11-27T19:51:28.138361+00:00",
+  "data_quality": {
+    "raw_rows": 17410,
+    "valid_candles": 13779,
+    "missing_ohlc_rows": 3631,
+    "invalid_ohlc_rows": 0,
+    "first_timestamp_utc": "2024-07-05T04:00:00+00:00",
+    "last_timestamp_utc": "2026-11-24T11:35:38+00:00",
+    "duplicate_timestamps": 0,
+    "non_monotonic_timestamps": 0,
+    "gaps_over_one_hour": 610,
+    "two_hour_gaps": 466,
+    "gaps_over_24_hours": 137,
+    "max_gap_hours": 80.0
+  },
+  "baseline": {
+    "strategy": "Donchian Breakout + Chandelier Trailing Exit",
+    "validation_status": "IN_SAMPLE_RESEARCH_ONLY",
+    "initial_capital": 10000.0,
+    "final_capital": 13170.42,
+    "net_profit": 3170.42,
+    "return_pct": 31.7,
+    "total_trades": 185,
+    "winning_trades": 80,
+    "losing_trades": 105,
+    "win_rate": 43.24,
+    "profit_factor": 1.69,
+    "max_drawdown_pct": 8.16,
+    "sharpe_ratio": 0.16,
+    "sortino_ratio": 0.344,
+    "max_consecutive_losses": 17,
+    "avg_win": 97.29,
+    "avg_loss": 43.93,
+    "execution_assumptions": {
+      "fill": "next_bar_open",
+      "spread_usd_per_oz": 0.3,
+      "adverse_slippage_usd_per_oz_per_side": 0.05,
+      "round_trip_commission_usd_per_lot": 14.0,
+      "intrabar_stop_policy": "prior_stop_only_then_trail_for_next_bar",
+      "ema_fast_period": 50,
+      "ema_slow_period": 200,
+      "donchian_period": 20,
+      "initial_stop_atr": 2.0,
+      "trailing_stop_atr": 3.0,
+      "take_profit_multiple_atr": null,
+      "entry_sessions_utc": "07:00-21:00"
+    },
+    "trades": [
+      {
+        "type": "SELL",
+        "entry": 4187.2,
+        "exit": 4182.77,
+        "pnl": 8.58,
+        "gross_pnl": 8.86,
+        "commission": 0.28,
+        "return_pct": 0.068104,
+        "result": "win",
+        "entry_time": "2026-09-28T08:00:00+00:00",
+        "exit_time": "2026-09-29T10:00:00+00:00",
+        "exit_reason": "protective_stop"
+      },
+      {
+        "type": "SELL",
+        "entry": 4149.5,
+        "exit": 4121.7,
+        "pnl": 82.98,
+        "gross_pnl": 83.4,
+        "commission": 0.42,
+        "return_pct": 0.65843,
+        "result": "win",
+        "entry_time": "2026-10-07T09:00:00+00:00",
+        "exit_time": "2026-10-07T13:00:00+00:00",
+        "exit_reason": "protective_stop"
+      },
+      {
+        "type": "SELL",
+        "entry": 4188.8,
+        "exit": 4204.48,
+        "pnl": -31.64,
+        "gross_pnl": -31.36,
+        "commission": 0.28,
+        "return_pct": -0.249392,
+        "result": "loss",
+        "entry_time": "2026-10-12T13:00:00+00:00",
+        "exit_time": "2026-10-13T02:00:00+00:00",
+        "exit_reason": "protective_stop"
+      },
+      {
+        "type": "SELL",
+        "entry": 4163.2,
+        "exit": 4142.37,
+        "pnl": 62.07,
+        "gross_pnl": 62.49,
+        "commission": 0.42,
+        "return_pct": 0.490481,
+        "result": "win",
+        "entry_time": "2026-10-14T11:00:00+00:00",
+        "exit_time": "2026-10-15T00:00:00+00:00",
+        "exit_reason": "protective_stop"
+      },
+      {
+        "type": "SELL",
+        "entry": 4131.2,
+        "exit": 4155.26,
+        "pnl": -72.61,
+        "gross_pnl": -72.19,
+        "commission": 0.42,
+        "return_pct": -0.57103,
+        "result": "loss",
+        "entry_time": "2026-10-20T10:00:00+00:00",
+        "exit_time": "2026-10-20T14:00:00+00:00",
+        "exit_reason": "protective_stop"
+      },
+      {
+        "type": "SELL",
+        "entry": 4074.5,
+        "exit": 4105.95,
+        "pnl": -63.18,
+        "gross_pnl": -62.9,
+        "commission": 0.28,
+        "return_pct": -0.499703,
+        "result": "loss",
+        "entry_time": "2026-10-22T12:00:00+00:00",
+        "exit_time": "2026-10-22T12:00:00+00:00",
+        "exit_reason": "protective_stop"
+      },
+      {
+        "type": "SELL",
+        "entry": 4071.4,
+        "exit": 4047.84,
+        "pnl": 46.85,
+        "gross_pnl": 47.13,
+        "commission": 0.28,
+        "return_pct": 0.372396,
+        "result": "win",
+        "entry_time": "2026-10-22T14:00:00+00:00",
+        "exit_time": "2026-10-23T13:00:00+00:00",
+        "exit_reason": "protective_stop"
+      },
+      {
+        "type": "SELL",
+        "entry": 3984.1,
+        "exit": 3920.26,
+        "pnl": 127.41,
+        "gross_pnl": 127.69,
+        "commission": 0.28,
+        "return_pct": 1.00898,
+        "result": "win",
+        "entry_time": "2026-10-30T08:00:00+00:00",
+        "exit_time": "2026-11-02T13:00:00+00:00",
+        "exit_reason": "protective_stop"
+      },
+      {
+        "type": "SELL",
+        "entry": 3933.4,
+        "exit": 3915.83,
+        "pnl": 34.86,
+        "gross_pnl": 35.14,
+        "commission": 0.28,
+        "return_pct": 0.273336,
+        "result": "win",
+        "entry_time": "2026-11-12T09:00:00+00:00",
+        "exit_time": "2026-11-13T01:00:00+00:00",
+        "exit_reason": "protective_stop"
+      },
+      {
+        "type": "SELL",
+        "entry": 3775.8,
+        "exit": 3585.17,
+        "pnl": 380.98,
+        "gross_pnl": 381.26,
+        "commission": 0.28,
+        "return_pct": 2.978841,
+        "result": "win",
+        "entry_time": "2026-11-18T08:00:00+00:00",
+        "exit_time": "2026-11-22T23:00:00+00:00",
+        "exit_reason": "protective_stop"
+      }
+    ]
+  },
+  "periods": [
+    {
+      "period": "2024 H2",
+      "candles": 2839,
+      "trades": 41,
+      "profit_factor": 0.76,
+      "return_pct": -3.03,
+      "max_drawdown_pct": 8.16,
+      "win_rate": 29.27,
+      "buy_profit_factor": 0.71,
+      "sell_profit_factor": 0.88
+    },
+    {
+      "period": "2025 H1",
+      "candles": 2868,
+      "trades": 37,
+      "profit_factor": 1.19,
+      "return_pct": 1.53,
+      "max_drawdown_pct": 3.85,
+      "win_rate": 45.95,
+      "buy_profit_factor": 1.1,
+      "sell_profit_factor": 1.44
+    },
+    {
+      "period": "2025 H2",
+      "candles": 2893,
+      "trades": 38,
+      "profit_factor": 2.53,
+      "return_pct": 13.07,
+      "max_drawdown_pct": 3.09,
+      "win_rate": 47.37,
+      "buy_profit_factor": 2.96,
+      "sell_profit_factor": 0.76
+    },
+    {
+      "period": "2026 YTD",
+      "candles": 5179,
+      "trades": 58,
+      "profit_factor": 2.28,
+      "return_pct": 15.08,
+      "max_drawdown_pct": 5.0,
+      "win_rate": 50.0,
+      "buy_profit_factor": 1.85,
+      "sell_profit_factor": 2.59
+    }
+  ],
+  "cost_stress": [
+    {
+      "scenario": "base",
+      "spread_pips": 0.3,
+      "slippage_price": 0.05,
+      "commission_per_lot": 7.0,
+      "trades": 185,
+      "profit_factor": 1.69,
+      "return_pct": 31.7,
+      "max_drawdown_pct": 8.16
+    },
+    {
+      "scenario": "stressed",
+      "spread_pips": 0.6,
+      "slippage_price": 0.15,
+      "commission_per_lot": 14.0,
+      "trades": 186,
+      "profit_factor": 1.54,
+      "return_pct": 24.32,
+      "max_drawdown_pct": 8.31
+    },
+    {
+      "scenario": "severe",
+      "spread_pips": 1.0,
+      "slippage_price": 0.25,
+      "commission_per_lot": 20.0,
+      "trades": 188,
+      "profit_factor": 1.47,
+      "return_pct": 21.35,
+      "max_drawdown_pct": 8.46
+    }
+  ],
+  "trade_statistics": {
+    "closed_trades": 185,
+    "expectancy_usd_per_trade": 17.14,
+    "mean_return_pct_per_trade": 0.1535,
+    "median_return_pct_per_trade": -0.2175,
+    "return_stddev_pct": 0.9598,
+    "naive_trade_t_stat": 2.175,
+    "note": "The t-stat assumes independent trades and is descriptive only; block bootstrap is preferred here."
+  },
+  "block_bootstrap": {
+    "paths": 5000,
+    "block_size_trades": 5,
+    "seed": 20261127,
+    "probability_of_loss_pct": 1.82,
+    "ending_return_p05_pct": 5.71,
+    "ending_return_median_pct": 31.63,
+    "ending_return_p95_pct": 65.6,
+    "max_drawdown_median_pct": 6.15,
+    "max_drawdown_p95_pct": 11.44
+  },
+  "attribution": {
+    "by_direction": {
+      "BUY": {
+        "trades": 119,
+        "win_rate_pct": 41.18,
+        "profit_factor": 1.51,
+        "expectancy_usd": 12.82
+      },
+      "SELL": {
+        "trades": 66,
+        "win_rate_pct": 46.97,
+        "profit_factor": 2.0,
+        "expectancy_usd": 24.92
+      }
+    },
+    "by_exit_reason": {
+      "protective_stop": {
+        "trades": 185,
+        "win_rate_pct": 43.24,
+        "profit_factor": 1.69,
+        "expectancy_usd": 17.14
+      }
+    },
+    "by_entry_session": {
+      "London_07_12_UTC": {
+        "trades": 95,
+        "win_rate_pct": 47.37,
+        "profit_factor": 1.72,
+        "expectancy_usd": 17.63
+      },
+      "NY_overlap_13_16_UTC": {
+        "trades": 90,
+        "win_rate_pct": 38.89,
+        "profit_factor": 1.66,
+        "expectancy_usd": 16.62
+      },
+      "NY_afternoon_17_20_UTC": {
+        "trades": 0,
+        "win_rate_pct": 0.0,
+        "profit_factor": null,
+        "expectancy_usd": 0.0
+      }
+    }
+  }
+}

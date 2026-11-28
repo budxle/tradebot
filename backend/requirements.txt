@@ -1,0 +1,15 @@
+fastapi>=0.110.0
+uvicorn[standard]>=0.28.0
+pydantic>=2.6.0
+pydantic-settings>=2.2.0
+sqlalchemy>=2.0.28
+pandas>=2.2.1
+numpy>=1.26.4
+yfinance>=0.2.40
+feedparser>=6.0.11
+anthropic>=0.18.1
+requests>=2.31.0
+python-dotenv>=1.0.1
+pytest>=8.1.0
+# MetaTrader5 package (official package is Windows-native; on macOS/Linux use conditional import/mock)
+MetaTrader5>=5.0.45; sys_platform == 'win32'
